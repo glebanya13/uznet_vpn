@@ -1,0 +1,31 @@
+name: uznet_vpn
+description: "UzNet VPN - Secure, Fast, Private"
+publish_to: 'none'
+version: 1.0.4+42
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  provider: ^6.1.2
+  shared_preferences: ^2.3.3
+  http: ^1.2.2
+  crypto: ^3.0.5
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  flutter_v2ray:
+    path: packages/flutter_v2ray
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
